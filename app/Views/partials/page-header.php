@@ -1,0 +1,20 @@
+<div class="page-header d-print-none">
+    <div class="container-xl">
+        <div class="row g-2 align-items-center">
+            <div class="col">
+                <!-- Page pre-title -->
+                <!-- <div class="page-pretitle">
+                    Overview
+                </div> -->
+                <h2 class="text-center">
+                    <?= $title; ?>
+                    <?php if ($title === 'Absensi') : ?>
+                        <div class="text-muted fs-6">
+                            Silakan melakukan absensi hari ini.
+                        </div>
+                    <?php endif; ?>
+                </h2>
+            </div>
+        </div>
+    </div>
+</div>
